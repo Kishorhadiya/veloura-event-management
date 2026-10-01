@@ -1,0 +1,153 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --brand-pink: #ff1e6f;
+    --brand-pink-hover: #e0155d;
+    --brand-purple: #7e22ce;
+    --brand-purple-dark: #6b21a8;
+    --brand-navy: #0c084d;
+  }
+
+  body {
+    background-color: #faf9fe;
+    color: #1e1b4b;
+    font-family: 'Plus Jakarta Sans', 'Poppins', sans-serif;
+    overflow-x: hidden;
+  }
+}
+
+/* Custom scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #f1f0f7;
+}
+::-webkit-scrollbar-thumb {
+  background: #c084fc;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #9333ea;
+}
+
+/* UniEvents Gradient Headers */
+.bg-uni-hero {
+  background: linear-gradient(135deg, #a855f7 0%, #7e22ce 40%, #581c87 80%, #3b0764 100%);
+  position: relative;
+}
+
+.bg-uni-banner {
+  background: linear-gradient(135deg, #9333ea 0%, #7e22ce 50%, #6b21a8 100%);
+}
+
+.bg-uni-add-event {
+  background: linear-gradient(90deg, #9333ea 0%, #a855f7 50%, #c084fc 100%);
+}
+
+.bg-uni-crowd {
+  background-image: 
+    radial-gradient(ellipse at center, rgba(168, 85, 247, 0.4) 0%, rgba(88, 28, 135, 0.95) 100%),
+    url("https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&w=1920&q=80");
+  background-size: cover;
+  background-position: center top;
+}
+
+/* Festive abstract background ribbon decoration */
+.bg-uni-ribbons {
+  background-color: #fbfafd;
+  background-image: radial-gradient(at 10% 20%, rgba(216, 180, 254, 0.25) 0px, transparent 50%),
+                    radial-gradient(at 90% 80%, rgba(253, 164, 175, 0.2) 0px, transparent 50%),
+                    radial-gradient(at 50% 50%, rgba(254, 240, 138, 0.15) 0px, transparent 60%);
+}
+
+/* Button styles */
+.btn-pink {
+  background-color: #ff1e6f;
+  color: #ffffff;
+  font-weight: 700;
+  border-radius: 9999px;
+  padding: 0.75rem 2rem;
+  transition: all 0.2s ease-in-out;
+  box-shadow: 0 8px 20px -4px rgba(255, 30, 111, 0.4);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.btn-pink:hover {
+  background-color: #e0155d;
+  box-shadow: 0 12px 25px -4px rgba(255, 30, 111, 0.5);
+  transform: translateY(-2px);
+}
+
+.btn-purple-outline {
+  border: 2px solid #9333ea;
+  color: #9333ea;
+  background-color: transparent;
+  font-weight: 700;
+  border-radius: 9999px;
+  padding: 0.65rem 2rem;
+  transition: all 0.2s ease-in-out;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.btn-purple-outline:hover {
+  background-color: #9333ea;
+  color: #ffffff;
+  box-shadow: 0 8px 20px -4px rgba(147, 51, 234, 0.4);
+  transform: translateY(-2px);
+}
+
+.btn-white-outline {
+  border: 2px solid rgba(255, 255, 255, 0.7);
+  color: #ffffff;
+  background-color: transparent;
+  font-weight: 700;
+  border-radius: 9999px;
+  padding: 0.65rem 2rem;
+  transition: all 0.2s ease-in-out;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.btn-white-outline:hover {
+  background-color: #ffffff;
+  color: #7e22ce;
+  border-color: #ffffff;
+  transform: translateY(-2px);
+}
+
+/* Free Badge */
+.badge-free {
+  position: absolute;
+  top: 0;
+  right: 0;
+  background: linear-gradient(135deg, #ef4444 0%, #dc2626 100%);
+  color: #ffffff;
+  font-size: 0.75rem;
+  font-weight: 900;
+  padding: 0.35rem 1.25rem;
+  border-bottom-left-radius: 1rem;
+  letter-spacing: 0.05em;
+  box-shadow: -2px 2px 8px rgba(220, 38, 38, 0.3);
+  z-index: 10;
+}
+
+/* Ribbon graphics simulation */
+.festive-confetti {
+  background-image: 
+    radial-gradient(circle at 15% 50%, rgba(236, 72, 153, 0.15) 8px, transparent 9px),
+    radial-gradient(circle at 85% 30%, rgba(168, 85, 247, 0.15) 12px, transparent 13px),
+    radial-gradient(circle at 50% 80%, rgba(234, 179, 8, 0.15) 10px, transparent 11px);
+}

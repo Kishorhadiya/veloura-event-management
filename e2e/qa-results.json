@@ -1,0 +1,219 @@
+{
+  "timestamp": "2026-06-01T18:44:17.433Z",
+  "baseUrl": "http://localhost:5174",
+  "startup": {
+    "httpOk": true,
+    "title": "event-management"
+  },
+  "auth": {
+    "invalidLoginStaysOnPage": true,
+    "loginSuccess": true,
+    "sessionPersists": true,
+    "forgotPasswordExists": false,
+    "logoutWorks": true,
+    "afterLogoutProtected": true
+  },
+  "navigation": [
+    {
+      "link": "Events",
+      "url": "http://localhost:5174/Events",
+      "ok": true
+    },
+    {
+      "link": "Dashboard",
+      "url": "http://localhost:5174/Dashboard",
+      "ok": true
+    },
+    {
+      "link": "About",
+      "url": "http://localhost:5174/About",
+      "ok": true
+    },
+    {
+      "link": "Contact",
+      "url": "http://localhost:5174/Contact",
+      "ok": true
+    },
+    {
+      "link": "My Tickets",
+      "url": "http://localhost:5174/MyBookings"
+    },
+    {
+      "link": "Scanner",
+      "url": "http://localhost:5174/Scanner"
+    },
+    {
+      "footer": "Home Base",
+      "url": "http://localhost:5174/"
+    },
+    {
+      "footer": "VIP Experiences",
+      "url": "http://localhost:5174/Events"
+    },
+    {
+      "footer": "About Sovereignty",
+      "url": "http://localhost:5174/About"
+    },
+    {
+      "footer": "Contact Concierge",
+      "url": "http://localhost:5174/Contact"
+    }
+  ],
+  "routes": [
+    {
+      "route": "/Events",
+      "loggedOutRedirect": true
+    },
+    {
+      "route": "/Dashboard",
+      "loggedOutRedirect": true
+    },
+    {
+      "route": "/Profile",
+      "loggedOutRedirect": true
+    },
+    {
+      "route": "/MyBookings",
+      "loggedOutRedirect": true
+    },
+    {
+      "page": "/Wallet",
+      "url": "http://localhost:5174/Wallet",
+      "redirectedLogin": false
+    },
+    {
+      "page": "/Wishlist",
+      "url": "http://localhost:5174/Wishlist",
+      "redirectedLogin": false
+    },
+    {
+      "page": "/Scanner",
+      "url": "http://localhost:5174/Scanner",
+      "redirectedLogin": false
+    },
+    {
+      "page": "/create-event",
+      "url": "http://localhost:5174/create-event",
+      "redirectedLogin": false
+    },
+    {
+      "page": "/Contact",
+      "url": "http://localhost:5174/Contact",
+      "redirectedLogin": false
+    },
+    {
+      "page": "/About",
+      "url": "http://localhost:5174/About",
+      "redirectedLogin": false
+    },
+    {
+      "page": "/About-public",
+      "redirectedLogin": false
+    }
+  ],
+  "dashboard": {
+    "hasStats": true
+  },
+  "events": {
+    "cardCount": 15,
+    "searchWorks": true,
+    "filtersPresent": true
+  },
+  "eventDetail": {
+    "hasTitle": true,
+    "hasSchedule": true,
+    "hasSpeakers": true,
+    "hasCountdown": true,
+    "hasTicketPlans": true
+  },
+  "booking": {
+    "quantitySelector": true,
+    "tierSelector": true,
+    "successFlow": true,
+    "qrVisible": false
+  },
+  "myTickets": {
+    "hasContent": true,
+    "downloadButton": false
+  },
+  "profile": {
+    "updateAttempted": true
+  },
+  "responsive": [
+    {
+      "width": 320,
+      "height": 568,
+      "horizontalOverflow": false,
+      "hasMobileMenu": true
+    },
+    {
+      "width": 375,
+      "height": 812,
+      "horizontalOverflow": false,
+      "hasMobileMenu": true
+    },
+    {
+      "width": 425,
+      "height": 812,
+      "horizontalOverflow": false,
+      "hasMobileMenu": true
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "horizontalOverflow": false,
+      "hasMobileMenu": true
+    },
+    {
+      "width": 1024,
+      "height": 768,
+      "horizontalOverflow": false,
+      "hasMobileMenu": true
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "horizontalOverflow": false,
+      "hasMobileMenu": true
+    }
+  ],
+  "consoleErrors": [],
+  "networkFailures": [],
+  "brokenImages": [],
+  "viteWarnings": [],
+  "bugs": [],
+  "passed": [
+    "Home loads with HTTP 200",
+    "Protected /Events redirects to Login",
+    "Protected /Dashboard redirects to Login",
+    "Protected /Profile redirects to Login",
+    "Protected /MyBookings redirects to Login",
+    "Invalid login rejected",
+    "Login with toxic@gmail.com succeeds",
+    "Session persists after reload",
+    "Forgot password N/A (not implemented)",
+    "Navbar Events works",
+    "Navbar Dashboard works",
+    "Navbar About works",
+    "Navbar Contact works",
+    "Navbar My Tickets navigates",
+    "Navbar Scanner navigates",
+    "Dashboard stats visible",
+    "Events page shows 15 event links",
+    "Event search input accepts text",
+    "Booking flow reaches success state",
+    "My Tickets page renders content",
+    "Luxury profile page loaded",
+    "Profile update submitted",
+    "Page /Wallet loads when authenticated",
+    "Page /Wishlist loads when authenticated",
+    "Page /Scanner loads when authenticated",
+    "Page /create-event loads when authenticated",
+    "Page /Contact loads when authenticated",
+    "Page /About loads when authenticated",
+    "After logout, Dashboard redirects to Login",
+    "About is public",
+    "Contact is public"
+  ],
+  "failed": []
+}
